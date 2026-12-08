@@ -2,5 +2,9 @@ This is my first line.
 this is 2nd line
 thisrd line
 fouth line
+<<<<<<< HEAD
 fifth
 sixth
+=======
+fifth
+>>>>>>> feature-branch
